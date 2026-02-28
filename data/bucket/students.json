@@ -1,0 +1,97 @@
+[
+  {
+    "id": "S001",
+    "name": "Arjun Sharma",
+    "stage": "STAGE_1",
+    "priority": 1,
+    "solo_eligible": false,
+    "required_sorties_per_week": 3,
+    "availability": {
+      "monday": ["08:00-12:00", "14:00-17:00"],
+      "tuesday": ["08:00-17:00"],
+      "wednesday": ["08:00-12:00"],
+      "thursday": ["08:00-17:00"],
+      "friday": ["08:00-15:00"],
+      "saturday": [],
+      "sunday": []
+    },
+    "completed_sorties": 5,
+    "sortie_types_needed": ["CIRCUITS", "NAV"]
+  },
+  {
+    "id": "S002",
+    "name": "Priya Nair",
+    "stage": "STAGE_2",
+    "priority": 2,
+    "solo_eligible": true,
+    "required_sorties_per_week": 4,
+    "availability": {
+      "monday": ["08:00-17:00"],
+      "tuesday": ["08:00-17:00"],
+      "wednesday": ["08:00-17:00"],
+      "thursday": ["08:00-17:00"],
+      "friday": ["08:00-17:00"],
+      "saturday": ["08:00-12:00"],
+      "sunday": []
+    },
+    "completed_sorties": 18,
+    "sortie_types_needed": ["SOLO", "CHK_PREP"]
+  },
+  {
+    "id": "S003",
+    "name": "Rahul Verma",
+    "stage": "STAGE_1",
+    "priority": 3,
+    "solo_eligible": false,
+    "required_sorties_per_week": 2,
+    "availability": {
+      "monday": ["08:00-12:00"],
+      "tuesday": ["14:00-17:00"],
+      "wednesday": ["08:00-17:00"],
+      "thursday": ["08:00-12:00"],
+      "friday": ["08:00-17:00"],
+      "saturday": [],
+      "sunday": []
+    },
+    "completed_sorties": 2,
+    "sortie_types_needed": ["CIRCUITS"]
+  },
+  {
+    "id": "S004",
+    "name": "Meera Pillai",
+    "stage": "STAGE_3",
+    "priority": 1,
+    "solo_eligible": true,
+    "required_sorties_per_week": 5,
+    "availability": {
+      "monday": ["08:00-17:00"],
+      "tuesday": ["08:00-17:00"],
+      "wednesday": ["08:00-17:00"],
+      "thursday": ["08:00-17:00"],
+      "friday": ["08:00-17:00"],
+      "saturday": ["08:00-17:00"],
+      "sunday": []
+    },
+    "completed_sorties": 35,
+    "sortie_types_needed": ["CHK_PREP", "NAV", "SOLO"]
+  },
+  {
+    "id": "S005",
+    "name": "Vikram Singh",
+    "stage": "STAGE_2",
+    "priority": 2,
+    "solo_eligible": false,
+    "required_sorties_per_week": 3,
+    "availability": {
+      "monday": ["08:00-17:00"],
+      "tuesday": ["08:00-12:00"],
+      "wednesday": ["08:00-17:00"],
+      "thursday": [],
+      "friday": ["08:00-17:00"],
+      "saturday": ["08:00-12:00"],
+      "sunday": []
+    },
+    "completed_sorties": 12,
+    "sortie_types_needed": ["NAV", "CIRCUITS"]
+  }
+]

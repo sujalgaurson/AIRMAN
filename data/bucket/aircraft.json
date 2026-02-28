@@ -1,0 +1,55 @@
+[
+  {
+    "id": "AC01",
+    "type": "C172",
+    "call_sign": "VT-AAA",
+    "maintenance_status": "SERVICEABLE",
+    "maintenance_blocks": [],
+    "sim_mapping": "SIM01",
+    "availability_windows": {
+      "monday": ["07:00-17:00"],
+      "tuesday": ["07:00-17:00"],
+      "wednesday": ["07:00-17:00"],
+      "thursday": ["07:00-17:00"],
+      "friday": ["07:00-17:00"],
+      "saturday": ["07:00-14:00"],
+      "sunday": []
+    }
+  },
+  {
+    "id": "AC02",
+    "type": "C172",
+    "call_sign": "VT-BBB",
+    "maintenance_status": "SERVICEABLE",
+    "maintenance_blocks": [
+      {"date": "2026-02-27", "from": "08:00", "to": "12:00", "reason": "100hr inspection"}
+    ],
+    "sim_mapping": "SIM01",
+    "availability_windows": {
+      "monday": ["07:00-17:00"],
+      "tuesday": ["07:00-17:00"],
+      "wednesday": ["07:00-17:00"],
+      "thursday": ["07:00-17:00"],
+      "friday": ["07:00-17:00"],
+      "saturday": ["07:00-14:00"],
+      "sunday": []
+    }
+  },
+  {
+    "id": "AC03",
+    "type": "PA28",
+    "call_sign": "VT-CCC",
+    "maintenance_status": "SERVICEABLE",
+    "maintenance_blocks": [],
+    "sim_mapping": "SIM02",
+    "availability_windows": {
+      "monday": ["07:00-17:00"],
+      "tuesday": ["07:00-17:00"],
+      "wednesday": ["07:00-17:00"],
+      "thursday": ["07:00-17:00"],
+      "friday": ["07:00-17:00"],
+      "saturday": [],
+      "sunday": []
+    }
+  }
+]

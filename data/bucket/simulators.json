@@ -1,0 +1,30 @@
+[
+  {
+    "id": "SIM01",
+    "type": "C172_SIM",
+    "max_sessions_per_day": 4,
+    "availability": {
+      "monday": ["07:00-20:00"],
+      "tuesday": ["07:00-20:00"],
+      "wednesday": ["07:00-20:00"],
+      "thursday": ["07:00-20:00"],
+      "friday": ["07:00-20:00"],
+      "saturday": ["08:00-16:00"],
+      "sunday": []
+    }
+  },
+  {
+    "id": "SIM02",
+    "type": "PA28_SIM",
+    "max_sessions_per_day": 3,
+    "availability": {
+      "monday": ["08:00-18:00"],
+      "tuesday": ["08:00-18:00"],
+      "wednesday": ["08:00-18:00"],
+      "thursday": ["08:00-18:00"],
+      "friday": ["08:00-18:00"],
+      "saturday": ["08:00-14:00"],
+      "sunday": []
+    }
+  }
+]

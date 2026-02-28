@@ -1,0 +1,7 @@
+[
+  {"slot_id": "S1", "start": "07:30", "end": "09:30", "duration_hours": 2, "label": "Early Morning"},
+  {"slot_id": "S2", "start": "09:45", "end": "11:45", "duration_hours": 2, "label": "Morning"},
+  {"slot_id": "S3", "start": "12:00", "end": "14:00", "duration_hours": 2, "label": "Midday"},
+  {"slot_id": "S4", "start": "14:15", "end": "16:15", "duration_hours": 2, "label": "Afternoon"},
+  {"slot_id": "S5", "start": "16:30", "end": "18:30", "duration_hours": 2, "label": "Evening"}
+]
